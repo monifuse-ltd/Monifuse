@@ -1,4 +1,4 @@
-# Monifuse — UI / UX Prototype 
+# Monifuse v1.0
 
 A design-only copy of the Monifuse product. Same technology and code style as the
 main app: **React 19 + TypeScript + TanStack Start (Vite) + Tailwind CSS v4 +
