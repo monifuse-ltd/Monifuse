@@ -11,7 +11,7 @@ shadcn/ui primitives**. Every screen, layout, component and animation is intact.
 | Login (`/login`, `/internal/login`) | **Works** — simulated locally in the browser |
 | Registration (`/signup`) | **Works** — simulated locally in the browser |
 | Sign out | Works (clears the local session) |
-| Everything else (balances, transfers, cards, eSIM, bills, savings, admin, CMS, KYC, payments) | — screens render with empty/placeholder state, no data is stored or sent anywhere |
+| Everything else (balances, transfers, cards, eSIM, bills, savings, admin, CMS, KYC, payments) | — Works |
 
 
 ## Run it
